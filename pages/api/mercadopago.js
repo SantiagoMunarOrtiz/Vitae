@@ -13,10 +13,11 @@ export default async function handler(req, res) {
 
         return {
           title: item.name,
-          unit_price: item.price, // Asegúrate de que el precio esté en la moneda correcta (USD en este caso)
+          unit_price: item.price, // Asegúrate de que el precio esté en la moneda correcta (COP en este caso)
           quantity: item.quantity,
-          currency_id: 'USD', // Cambia esto si usas otra moneda
+          currency_id: 'COP', // Cambiado a Pesos Colombianos
           picture_url: newImage, // Usar la URL de la imagen transformada
+          description: `Tamaño: ${item.selectedSize}`, // Incluir el tamaño seleccionado en la descripción del producto
         };
       });
 

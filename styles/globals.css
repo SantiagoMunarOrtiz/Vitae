@@ -212,10 +212,12 @@ text-align: end;
 .products-heading h2{
   font-size: 40px;
   font-weight: 800;
+  
 }
 .products-heading p{
   font-size: 16px;
   font-weight: 200;
+  
 }
 .footer-banner-container{
   padding: 100px 40px;
@@ -226,11 +228,13 @@ text-align: end;
   line-height: 1; 
   color: white;
   width: 100%;
-  margin-top: 120px;
+  margin-top: 110px;
+ 
 }
 .banner-desc{
   display: flex ;
   justify-content: space-between;
+ 
 }
 .banner-desc button{
   border-radius: 15px;
@@ -239,6 +243,7 @@ text-align: end;
   color: rgb(7, 69, 6);
   border: none;
   margin-top: 40px;
+  margin-left: 14px;
   font-size: 18px;
   font-weight: 500;
   cursor: pointer;
@@ -251,10 +256,12 @@ text-align: end;
 .banner-desc .left h3{
   font-weight: 900;
   font-size: 80px;
-  margin-left: 25px;
+  margin-right: 25px;
+  
 }
 .banner-desc .left p{
   margin:18px;
+  
 }
 .footer-banner-image{
   position: absolute;
@@ -455,7 +462,7 @@ padding: 30px 65px;
 }
 .small-image{
   border-radius: 8px;
-  background-color:#0c9008;
+  background-color:#ffffff;
   width: 70px;
   height: 70px;
   cursor: pointer;
