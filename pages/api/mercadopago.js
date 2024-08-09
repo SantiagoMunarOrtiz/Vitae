@@ -30,11 +30,6 @@ export default async function handler(req, res) {
           success: `${req.headers.origin}/success`,
           failure: `${req.headers.origin}/canceled`,
           pending: `${req.headers.origin}/pending`,
-<<<<<<< HEAD
-          pending: `${req.headers.origin}/pending`,
-=======
-      
->>>>>>> ebb366b (update primer prototype)
         },
         auto_return: 'approved',
         notification_url: `${req.headers.origin}/api/notifications`, // URL para recibir notificaciones IPN
