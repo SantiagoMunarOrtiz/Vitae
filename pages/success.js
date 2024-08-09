@@ -35,9 +35,10 @@ const Success = () => {
         <p className="email-msg">Revisa tu correo para obtener el recibo.</p>
         <p className="description">
           Si tienes alguna pregunta, por favor envía un email a 
-          <a className="email" href="mailto:soporte@ejemplo.com">
-            soporte@ejemplo.com
-          </a>
+          <a className="email" href="Videcol01@gmail.com">
+  Videcol01@gmail.com
+</a>
+
         </p>
         <p>Serás redirigido a la página principal en breve...</p>
       </div>
