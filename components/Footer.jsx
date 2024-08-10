@@ -4,7 +4,7 @@ import { AiFillInstagram, AiOutlineTwitter } from 'react-icons/ai';
 const Footer = () => {
   return (
     <div className="footer-container">
-      <p>2024 VIDECOL All rights reserved</p>
+      <p>2024 VIDECOL All rights reserve</p>
       <p className="icons">
         <a href="https://www.instagram.com/videcolproductosecologicos/" target="_blank" rel="noopener noreferrer">
           <AiFillInstagram />
