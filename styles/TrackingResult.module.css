@@ -1,0 +1,229 @@
+.resultCard {
+  width: 100%;
+  max-width: 900px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-top: 40px;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  animation: slideUpFade 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.header {
+  padding: 30px 40px;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.headerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.guideLabel {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #9aa0a6;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.guideNumber {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #F37021;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.statusBadge {
+  background: #E8F0FE;
+  color: #1967D2;
+  padding: 15px 25px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 4px 15px rgba(25, 103, 210, 0.1);
+}
+
+.statusIconWrapper {
+  background: #34A853;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  box-shadow: 0 0 0 4px rgba(52, 168, 83, 0.2);
+  animation: pulse 2s infinite;
+}
+
+.statusLabel {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin-bottom: 2px;
+}
+
+.statusText {
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.statusDate {
+  font-size: 0.8rem;
+  color: #5f6368;
+  margin-top: 4px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 40px;
+  background: #fafafa;
+}
+
+.detailCard {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+  transition: transform 0.3s ease;
+}
+
+.detailCard:hover {
+  transform: translateY(-2px);
+}
+
+.detailLabel {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #9aa0a6;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.detailValue {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #F37021;
+}
+
+.progressBarBg {
+  width: 100%;
+  height: 6px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, #F37021, #ff8c00);
+  border-radius: 10px;
+  width: 0%;
+  animation: fillProgress 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: 0.3s;
+}
+
+.progressBarFill.green {
+  background: linear-gradient(90deg, #34A853, #4CAF50);
+}
+
+.footer {
+  padding: 25px 40px;
+  background: white;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.updateInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9aa0a6;
+  font-size: 0.9rem;
+}
+
+.actionButton {
+  background: #F37021;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(243, 112, 33, 0.3);
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.actionButton:hover {
+  background: #d95f18;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(243, 112, 33, 0.4);
+}
+
+@keyframes slideUpFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(52, 168, 83, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(52, 168, 83, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(52, 168, 83, 0); }
+}
+
+@keyframes fillProgress {
+  to { width: var(--progress-width); }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  
+  .header {
+    padding: 25px;
+  }
+  
+  .guideNumber {
+    font-size: 2rem;
+  }
+  
+  .footer {
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+  }
+  
+  .actionButton {
+    width: 100%;
+  }
+}

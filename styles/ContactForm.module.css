@@ -1,0 +1,135 @@
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.formTitle {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #324d67;
+  margin-bottom: 10px;
+}
+
+.inputGroup {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  outline: none;
+  font-family: inherit;
+  color: #324d67;
+}
+
+.textarea {
+  min-height: 150px;
+  resize: none;
+}
+
+.label {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  color: #9aa0a6;
+  font-size: 1rem;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  background-color: transparent;
+  padding: 0 4px;
+}
+
+/* Floating Label Effect */
+.input:focus,
+.textarea:focus,
+.input:not(:placeholder-shown),
+.textarea:not(:placeholder-shown) {
+  border-color: #0c9008;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(12, 144, 8, 0.1);
+}
+
+.input:focus ~ .label,
+.textarea:focus ~ .label,
+.input:not(:placeholder-shown) ~ .label,
+.textarea:not(:placeholder-shown) ~ .label {
+  top: -10px;
+  left: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0c9008;
+  background-color: white;
+}
+
+.submitBtn {
+  margin-top: 10px;
+  padding: 16px 24px;
+  background: linear-gradient(135deg, #0c9008 0%, #086d05 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(12, 144, 8, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.submitBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(12, 144, 8, 0.4);
+}
+
+.submitBtn:active {
+  transform: translateY(0);
+}
+
+.submitBtn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Loading Spinner */
+.submitBtn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.submitBtn.loading {
+  color: transparent;
+}
+
+.submitBtn.loading::after {
+  opacity: 1;
+}
+
+@keyframes spin {
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}

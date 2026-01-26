@@ -23,7 +23,7 @@ const Success = () => {
 
     // Limpiar el temporizador en caso de que el componente se desmonte antes
     return () => clearTimeout(timer);
-  }, [router]);
+  }, [router, setCartItems, setTotalPrice, setTotalQuantities]);
 
   return (
     <div className="success-wrapper">

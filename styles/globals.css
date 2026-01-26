@@ -205,19 +205,18 @@ text-align: end;
 }
 .products-heading{
   text-align: center;
-  margin: 40px 0px;
+  margin: 60px 0px 40px;
  color: #324d67;
-
 }
 .products-heading h2{
   font-size: 40px;
   font-weight: 800;
-  
+  margin-bottom: 10px;
 }
 .products-heading p{
-  font-size: 16px;
-  font-weight: 200;
-  
+  font-size: 18px;
+  font-weight: 300;
+  color: #5f5f5f;
 }
 .footer-banner-container{
   padding: 100px 40px;
@@ -656,6 +655,110 @@ margin-top: 160px;
 }
 .product-max-qty{
   margin-top: 10px;
+}
+
+/* Features Component Styles */
+.features-container {
+  display: flex;
+  justify-content: space-around;
+  margin: 60px 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 20px;
+  width: 300px;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  color: #0c9008;
+  margin-bottom: 15px;
+}
+
+.feature-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #324d67;
+  margin-bottom: 10px;
+}
+
+.feature-desc {
+  font-size: 0.9rem;
+  color: #5f5f5f;
+  line-height: 1.4;
+}
+
+/* Newsletter Component Styles */
+.newsletter-container {
+  background-color: #f8f9fa;
+  padding: 60px 20px;
+  margin-top: 80px;
+  margin-bottom: 40px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.newsletter-content h3 {
+  font-size: 2rem;
+  color: #324d67;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.newsletter-content p {
+  font-size: 1rem;
+  color: #5f5f5f;
+  margin-bottom: 30px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  max-width: 500px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 12px 20px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  font-size: 1rem;
+  outline: none;
+  min-width: 250px;
+}
+
+.newsletter-input:focus {
+  border-color: #0c9008;
+}
+
+.newsletter-button {
+  padding: 12px 30px;
+  background-color: #0c9008;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-button:hover {
+  background-color: #0aa01f;
 }
 
 @media screen and (max-width:800px) {

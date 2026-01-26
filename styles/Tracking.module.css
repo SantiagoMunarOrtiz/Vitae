@@ -1,0 +1,167 @@
+.trackingContainer {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #ffffff 0%, #f9fdf9 100%);
+  padding: 40px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background elements */
+.trackingContainer::before {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(12, 144, 8, 0.05) 0%, rgba(255,255,255,0) 70%);
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 0;
+}
+
+.contentWrapper {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 50px;
+  border-radius: 30px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #324d67;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #5f5f5f;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+.inputGroup {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.input {
+  width: 100%;
+  padding: 20px 20px 20px 55px;
+  font-size: 1.2rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 15px;
+  background: white;
+  transition: all 0.3s ease;
+  outline: none;
+  font-weight: 600;
+  color: #324d67;
+  letter-spacing: 1px;
+}
+
+.input:focus {
+  border-color: #0c9008;
+  box-shadow: 0 10px 30px rgba(12, 144, 8, 0.1);
+}
+
+.inputIcon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  color: #9aa0a6;
+  transition: color 0.3s ease;
+}
+
+.input:focus ~ .inputIcon {
+  color: #0c9008;
+}
+
+.trackButton {
+  width: 100%;
+  padding: 20px;
+  background: #0c9008;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 800;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(12, 144, 8, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.trackButton:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 15px 40px rgba(12, 144, 8, 0.4);
+  background: #0a7a06;
+}
+
+.trackButton:active {
+  transform: translateY(-1px);
+}
+
+.timeline {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 40px;
+  opacity: 0.7;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+  transition: all 0.5s ease;
+}
+
+.dot.active {
+  background-color: #0c9008;
+  transform: scale(1.2);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Truck Animation */
+.truckWrapper {
+  margin-bottom: 20px;
+  font-size: 4rem;
+  color: #0c9008;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}

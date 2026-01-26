@@ -10,12 +10,14 @@ export default {
       of: [{ type: 'image' }],
       options: {
         hotspot: true,
-      }
+      },
+      validation: Rule => Rule.required(),
     },
     { 
       name: 'name',
       title: 'Name',
       type: 'string',
+      validation: Rule => Rule.required(),
     },
     { 
       name: 'slug',
@@ -24,12 +26,14 @@ export default {
       options: {
         source: 'name',
         maxLength: 90,
-      }
+      },
+      validation: Rule => Rule.required(),
     },
     { 
       name: 'price',
       title: 'Price',
       type: 'number',
+      validation: Rule => Rule.required().min(0),
     },
     { 
       name: 'details',

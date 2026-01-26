@@ -5,11 +5,22 @@ import { Product } from '../../components';
 import { useStateContext } from '../../context/StateContext';
 
 const DetallesProducto = ({ product, products }) => {
-  const { image, name, details, price, sizes } = product;
   const [index, setIndex] = useState(0);
   const { decQty, incQty, qty, onAdd, setShowCart } = useStateContext();
+  
+  // Initialize selectedSize safely, defaulting to empty string if product/sizes are missing
+  const [selectedSize, setSelectedSize] = useState(product?.sizes?.[0] || '');
 
-  const [selectedSize, setSelectedSize] = useState(sizes && sizes.length > 0 ? sizes[0] : '');
+  // Defensive check if product is missing or null
+  if (!product) {
+    return (
+        <div className="product-detail-container">
+            <h1>Producto no encontrado</h1>
+        </div>
+    );
+  }
+
+  const { image, name, details, price, sizes } = product;
 
   const handleSizeClick = (size) => {
     setSelectedSize(size);
@@ -33,7 +44,11 @@ const DetallesProducto = ({ product, products }) => {
       <div className="product-detail-container">
         <div>
           <div className="image-container">
-            <img src={urlFor(image && image[index])} className="product-detail-image" alt={name} />
+            {image && image.length > 0 ? (
+                <img src={urlFor(image[index])} className="product-detail-image" alt={name || 'Producto'} />
+            ) : (
+                <div className="product-detail-image-placeholder">Imagen no disponible</div>
+            )}
           </div>
           <div className="small-images-container">
             {image?.map((item, i) => (
