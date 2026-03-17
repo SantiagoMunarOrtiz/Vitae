@@ -14,8 +14,8 @@ const WorkerVerification = ({ worker }) => {
     );
   }
 
-  // URL para el código QR: se forza a usar la de producción, para que al escanear desde un celular sí dirija a un dominio real (localhost en celular falla).
-  const baseUrl = 'https://www.videcol.com';
+  // URL para el código QR
+  const baseUrl = 'https://ecommerce-videcol-4au4.vercel.app';
   const verificationUrl = `${baseUrl}/worker/${worker.id}`;
 
   return (
