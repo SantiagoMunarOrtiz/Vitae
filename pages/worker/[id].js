@@ -15,7 +15,7 @@ const WorkerVerification = ({ worker }) => {
   }
 
   // URL para el código QR
-  const baseUrl = 'https://ecommerce-videcol-4au4.vercel.app';
+  const baseUrl = 'https://videcol.com';
   const verificationUrl = `${baseUrl}/worker/${worker.id}`;
 
   return (
