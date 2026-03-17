@@ -8,6 +8,7 @@ import toast from 'react-hot-toast';
 
 import { useStateContext } from '../context/StateContext';
 import { urlFor } from '../lib/client';
+import { formatPrice } from '../lib/utils';
 
 const Cart = () => {
   const cartRef = useRef<HTMLDivElement>(null);
@@ -87,7 +88,7 @@ const Cart = () => {
               <div className="item-desc">
                 <div className="flex top">
                   <h5>{item.name}</h5>
-                  <h4>${item.price}</h4>
+                  <h4>{formatPrice(item.price)}</h4>
                 </div>
                 <p>Tamaño: {item.selectedSize || 'N/A'}</p> {/* Muestra la medida seleccionada */}
                 <div className="flex bottom">
@@ -118,7 +119,7 @@ const Cart = () => {
           <div className="cart-bottom">
             <div className="total">
               <h3>Subtotal:</h3>
-              <h3>${totalPrice}</h3>
+              <h3>{formatPrice(totalPrice)}</h3>
             </div>
             
             {/* Abandoned Cart / Save Cart Feature */}

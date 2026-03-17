@@ -29,7 +29,7 @@ export default function RootLayout({
         </StateContext>
         
         <a
-          href="https://wa.me/573001234567"
+          href="https://wa.me/573155894782"
           target="_blank"
           rel="noopener noreferrer"
           style={{

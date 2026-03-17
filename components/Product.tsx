@@ -4,6 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { urlFor } from '../lib/client';
+import { formatPrice } from '../lib/utils';
 import { Product as ProductType } from '../types';
 
 interface ProductProps {
@@ -40,7 +41,7 @@ const Product = ({ product }: ProductProps) => {
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
           <p className="product-name">{name || 'Product Name'}</p>
-          <p className="product-price">${price != null ? price : 'N/A'}</p>
+          <p className="product-price">{price != null ? formatPrice(price) : 'N/A'}</p>
         </div>
       </Link>
       <style jsx>{`

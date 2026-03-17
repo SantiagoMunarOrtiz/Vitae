@@ -36,8 +36,8 @@ const Contact = () => {
               </div>
               <div className={styles.infoContent}>
                 <h3>Teléfono</h3>
-                <a href="tel:+573001234567">
-                  +57 300 123 4567
+                <a href="tel:+573155894782">
+                  +57 315 589 4782
                 </a>
               </div>
             </div>
@@ -48,8 +48,8 @@ const Contact = () => {
               </div>
               <div className={styles.infoContent}>
                 <h3>Email</h3>
-                <a href="mailto:info@videcol.com">
-                  info@videcol.com
+                <a href="mailto:videcol01@gmail.com">
+                  videcol01@gmail.com
                 </a>
               </div>
             </div>

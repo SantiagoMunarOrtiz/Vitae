@@ -3,6 +3,7 @@ import { AiOutlineMinus, AiOutlinePlus, AiFillStar, AiOutlineStar } from 'react-
 import { client, urlFor } from '../../lib/client';
 import { Product } from '../../components';
 import { useStateContext } from '../../context/StateContext';
+import { formatPrice } from '../../lib/utils';
 
 const DetallesProducto = ({ product, products }) => {
   const [index, setIndex] = useState(0);
@@ -77,7 +78,7 @@ const DetallesProducto = ({ product, products }) => {
           </div>
           <h4>Detalles: </h4>
           <p>{details}</p>
-          <p className="price">${price}</p>
+          <p className="price">{formatPrice(price)}</p>
           {sizes && sizes.length > 0 && (
             <div className="product-sizes">
               <h4>Tamaños Disponibles:</h4>

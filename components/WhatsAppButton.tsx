@@ -4,7 +4,7 @@ import { BsWhatsapp } from 'react-icons/bs';
 const WhatsAppButton = () => {
   return (
     <a
-      href="https://wa.me/573001234567" // Replace with actual number
+      href="https://wa.me/573155894782" // Replace with actual number
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-8 right-8 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 hover:shadow-[0_0_20px_rgba(37,211,102,0.6)] transition-all duration-300 flex items-center justify-center animate-bounce-slow cursor-pointer"
