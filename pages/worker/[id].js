@@ -40,6 +40,11 @@ const WorkerVerification = ({ worker }) => {
                 <h2 className={styles.name}>{worker.name}</h2>
                 <AiOutlineCheckCircle className={styles.verifiedBadge} title="Verificado Oficialmente" />
               </div>
+              {worker.idDocument && (
+                <p style={{ color: '#4b5563', fontSize: '1.1rem', marginBottom: '10px' }}>
+                  Identificación: <strong>{worker.idDocument}</strong>
+                </p>
+              )}
               <h3 className={styles.role}>{worker.role}</h3>
               
               <div className={styles.detailsGrid}>
